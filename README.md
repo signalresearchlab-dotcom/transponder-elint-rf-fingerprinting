@@ -25,3 +25,7 @@ Unlike standard protocol decoders that only read decoded bits, this project anal
 - **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
 - **Organization:** [Signal Research Lab](https://github.io)
 - **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
+
+## Consulting, Custom R&D & Collaboration
+
+![Signal Research Lab — Consulting & Collaboration](SIGNAL_RESEARCH_LAB_SERVICES.png)
