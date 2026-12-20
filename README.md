@@ -17,3 +17,11 @@ Unlike standard protocol decoders that only read decoded bits, this project anal
 * `scripts/cpr_range_solver.py` — Global (`Even+Odd`) and receiver-anchored single-frame Local CPR solver for 3D slant-range geometry.
 * `data/transponder_elint_signatures.csv` — Per-emitter hardware CFO, SNR, slant range, and flight-phase dataset.
 * `visuals/elint_rf_fingerprinting_dashboard.png` — 4-panel ELINT RF signature & traffic density dashboard.
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
